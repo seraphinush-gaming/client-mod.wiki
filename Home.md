@@ -1,3 +1,5 @@
+# TERA client mod
+
 ### Installation
 * Make directory at TERA/S1Game/CookedPC called `_mod`
 * Unzip wanted client mods into _mod folder
