@@ -6,21 +6,25 @@
 
 # Preview
 ### 50% transparent crit splash
+* [Download](https://github.com/seraphinush-gaming/client-mod/raw/master/TexturedFonts_trans50.zip)
 <p align="center">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/preview/texturedFonts_50.png?raw=true" alt="texturedFonts_50">
 </p>
 
 ### CharacterWindow UI, pastel, borderless
+* [Download](https://github.com/seraphinush-gaming/client-mod/raw/master/S1UI_CharacterWindow_pastel_borderless.zip)
 <p align="center">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/1_bdl.png?raw=true" alt="characterWindow_bdl">
 </p>
 
 ### CharacterWindow UI, pastel, borderless, all laurel pink
+* [Download](https://github.com/seraphinush-gaming/client-mod/raw/master/S1UI_CharacterWindow_pastel_borderless_laurel_pink.zip)
 <p align="center">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/1_bdl_pink.png?raw=true" alt="characterWindow_bdl_pink">
 </p>
 
-### CharacterWindow UI version 2, bld
+### CharacterWindow UI version 2, bdl
+* [Download](https://github.com/seraphinush-gaming/client-mod/raw/master/S1UI_CharacterWindow_2_bdl.zip)
 <p align="center">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_gunner.png?raw=true" alt="characterWindow_2_gunner">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_brawler.png?raw=true" alt="characterWindow_2_brawler">
@@ -28,7 +32,8 @@
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_valkyrie.png?raw=true" alt="characterWindow_2_valkyie">
 </p>
 
-### CharacterWindow UI version 2, bld, pastel
+### CharacterWindow UI version 2, bdl, pastel
+* [Download](https://github.com/seraphinush-gaming/client-mod/raw/master/S1UI_CharacterWindow_2_bdl_pastel.zip)
 <p align="center">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_pastel.png?raw=true" alt="characterWindow_2_pastel">
 </p>
@@ -50,11 +55,13 @@
 </p>
 
 ### 50% transparent Message UI
+* [Download](https://github.com/seraphinush-gaming/client-mod/raw/master/S1UI_Message_trans50.zip)
 <p align="center">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/preview/message.png?raw=true" alt="message">
 </p>
 
 ### 100% transparent QuestTaskInfo UI
+* [Download](https://github.com/seraphinush-gaming/client-mod/raw/master/S1UI_QuestTaskInfo_modern_trans100.zip)
 <p align="center">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/preview/questTaskInfo.png?raw=true" alt="questTaskInfo">
 </p>
