@@ -25,7 +25,7 @@
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_gunner.png?raw=true" alt="characterWindow_2_gunner">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_brawler.png?raw=true" alt="characterWindow_2_brawler">
 <img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_ninja.png?raw=true" alt="characterWindow_2_ninja">
-<img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_valkyie.png?raw=true" alt="characterWindow_2_valkyie">
+<img src="https://github.com/seraphinush-gaming/client-mod/blob/master/S1UI_CharacterWindow/preview/2_valkyrie.png?raw=true" alt="characterWindow_2_valkyie">
 </p>
 
 ### CharacterWindow UI version 2, bld, pastel
